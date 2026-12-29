@@ -1,6 +1,6 @@
 # Pennywise — Personal Expense Tracker
 
-Day 02 of building and shipping one project every day. Pennywise is a personal finance dashboard for recording income and expenses, organizing them by category, and viewing monthly spending.
+. Pennywise is a personal finance dashboard for recording income and expenses, organizing them by category, and viewing monthly spending.
 
 ## Stack
 
