@@ -1,0 +1,3 @@
+package com.expensetracker.categoryservice.category;
+import jakarta.persistence.*;import jakarta.validation.constraints.NotBlank;
+@Entity public class Category { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; @NotBlank private String name; private String color; protected Category(){} public Category(String name,String color){this.name=name;this.color=color;} public Long getId(){return id;} public String getName(){return name;} public String getColor(){return color;} public void setName(String name){this.name=name;} public void setColor(String color){this.color=color;} }
